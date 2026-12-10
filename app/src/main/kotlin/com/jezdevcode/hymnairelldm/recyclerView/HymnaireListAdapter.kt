@@ -13,7 +13,8 @@ import androidx.core.text.HtmlCompat
 
 class HymnaireListAdapter(private val context: Context,
                           private val numbers: List<String>,
-                          private val titles: List<String>
+                          private val titles: List<String>,
+                          private var onClick: (Int) -> Unit
                          ) : RecyclerView.Adapter<HymnaireListAdapter.HymnaireListViewHolder>() {
     
     //Representa una tarjeta individual del RecyclerView                     
@@ -44,6 +45,10 @@ class HymnaireListAdapter(private val context: Context,
         //holder.tvHymnTitle.text = title
         
         holder.cvListItem.setOnClickListener{
+            val index = holder.bindingAdapterPosition
+            if (position != RecyclerView.NO_POSITION){
+                onClick(position)
+            }
         }
     }
     

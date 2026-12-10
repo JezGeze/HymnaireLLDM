@@ -18,6 +18,7 @@
             </intent-filter>
         </activity>
         <activity android:name=".HymnaireListActivity" android:exported="true"></activity>
+        <activity android:name=".HymnPageActivity" android:exported="true"></activity>
     </application>
     
 </manifest>
