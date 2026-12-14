@@ -13,6 +13,7 @@ import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.jezdevcode.hymnairelldm.recyclerView.HymnaireListAdapter
 import android.content.Intent
+import android.content.Context
 
 class HymnaireListActivity : AppCompatActivity(), HymnaireListContract.HLView {
     //private lateinit var txtFrenchTitle: TextView
@@ -56,15 +57,22 @@ class HymnaireListActivity : AppCompatActivity(), HymnaireListContract.HLView {
     }
     
     fun adaptersInfo(hymnNumbersList: List<String>, titlesList: List<String>){
-        val adapter = HymnaireListAdapter(this, hymnNumbersList, titlesList) {index -> changeActivity()}
+        val adapter = HymnaireListAdapter(this, hymnNumbersList, titlesList) {index -> changeActivity(this,index,hymnNumbersList,titlesList)}
         recyclerView.layoutManager = LinearLayoutManager(this)
         recyclerView.adapter = adapter
     }
     
-    fun changeActivity(){
-    val intent = Intent(this,HymnPageActivity::class.java)
-    startActivity(intent)
+    companion object{
+        var hymnNumber = "0"
+        var hymnTitle = ""
+        fun changeActivity(context: Context, currentIndex: Int, hymnNumbersList: List<String>, titlesList: List<String>){
+            hymnNumber = hymnNumbersList[currentIndex]
+            hymnTitle = titlesList[currentIndex]
+            val intent = Intent(context,HymnPageActivity::class.java)
+            context.startActivity(intent)
+        }
     }
+    
     
     //Metodos de prueba, para borrar ******************************************************************************************
     

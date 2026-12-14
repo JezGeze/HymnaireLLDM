@@ -13,6 +13,13 @@
          android:background="@color/background_principal_menu"
          android:orientation="vertical">
 
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:textAlignment="center"
+             android:textSize="20sp"
+             android:id="@+id/tv_title" />
+
     </LinearLayout>
 
 </ScrollView>
