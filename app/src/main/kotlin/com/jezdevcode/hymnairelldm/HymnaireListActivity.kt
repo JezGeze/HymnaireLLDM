@@ -50,14 +50,30 @@ class HymnaireListActivity : AppCompatActivity(), HymnaireListContract.HLView {
         presenterHL.getInitialHymns()
     }
     
-    override fun showFrenchTitles(hymnNumberList: List<String>, frenchTitlesList: List<String>){
+    override fun showFrenchTitles(
+                                    hymnNumberList: List<String>,
+                                    frenchTitlesList: List<String>,
+                                    spanishTitlesList: List<String>,
+                                    hymnsTematicsList: List<String>,
+                                    hymnsFirstVersesList: List<String>,
+                                    hymnsChorusesList: List<String>,
+                                    hymnsVersesList: List<String>
+                                    ){
         //val textToFormater = frenchTitlesList.joinToString("<br>")
         //textFrenchTitle.text = HtmlCompat.fromHtml(textToFormater, HtmlCompat.FROM_HTML_MODE_LEGACY)
-        adaptersInfo(hymnNumberList, frenchTitlesList)
+        adaptersInfo(hymnNumberList, frenchTitlesList, spanishTitlesList, hymnsTematicsList, hymnsFirstVersesList, hymnsChorusesList, hymnsVersesList)
     }
     
-    fun adaptersInfo(hymnNumbersList: List<String>, titlesList: List<String>){
-        val adapter = HymnaireListAdapter(this, hymnNumbersList, titlesList) {index -> changeActivity(this,index,hymnNumbersList,titlesList)}
+    fun adaptersInfo(
+                    hymnNumbersList: List<String>,
+                    titlesList: List<String>,
+                    spanishTitlesList: List<String>,
+                    hymnsTematicsList: List<String>,
+                    hymnsFirstVersesList: List<String>,
+                    hymnsChorusesList: List<String>,
+                    hymnsVersesList: List<String>
+                    ){
+        val adapter = HymnaireListAdapter(this, hymnNumbersList, titlesList) {index -> changeActivity(this,index,hymnNumbersList,titlesList, spanishTitlesList, hymnsTematicsList, hymnsFirstVersesList, hymnsChorusesList, hymnsVersesList)}
         recyclerView.layoutManager = LinearLayoutManager(this)
         recyclerView.adapter = adapter
     }
@@ -65,9 +81,32 @@ class HymnaireListActivity : AppCompatActivity(), HymnaireListContract.HLView {
     companion object{
         var hymnNumber = "0"
         var hymnTitle = ""
-        fun changeActivity(context: Context, currentIndex: Int, hymnNumbersList: List<String>, titlesList: List<String>){
+        var hymnSpanishTitle = ""
+        var hymnTematic = ""
+        var hymnFirstVerse = ""
+        var hymnChorus = ""
+        var hymnVerses = ""
+        
+        fun changeActivity(
+                            context: Context,
+                            currentIndex: Int,
+                            hymnNumbersList: List<String>,
+                            titlesList: List<String>,
+                            spanishTitlesList: List<String>,
+                            hymnsTematicsList: List<String>,
+                            hymnsFirstVersesList: List<String>,
+                            hymnsChorusesList: List<String>,
+                            hymnsVersesList: List<String>
+            ){
+            
             hymnNumber = hymnNumbersList[currentIndex]
             hymnTitle = titlesList[currentIndex]
+            hymnSpanishTitle = spanishTitlesList[currentIndex]
+            hymnTematic = hymnsTematicsList[currentIndex]
+            hymnFirstVerse = hymnsFirstVersesList[currentIndex]
+            hymnChorus = hymnsChorusesList[currentIndex]
+            hymnVerses = hymnsVersesList[currentIndex]
+            
             val intent = Intent(context,HymnPageActivity::class.java)
             context.startActivity(intent)
         }

@@ -35,6 +35,24 @@ interface HymnDao {
     @Query("SELECT hymnNumber FROM hymns")
     suspend fun getAllHymnNumber(): List<String>
     
+    @Query("SELECT hymnSpanishTitle FROM hymns")
+    suspend fun getAllHymnSpanishTitle(): List<String>
+    
+    
+    @Query("SELECT hymnTematic FROM hymns")
+    suspend fun getAllHymnsTematics(): List<String>
+    
+    
+    @Query("SELECT hymnFirstVerse FROM hymns")
+    suspend fun getAllHymnsFirstVerse(): List<String>
+    
+    @Query("SELECT hymnChorus FROM hymns")
+    suspend fun getAllHymnsChorus(): List<String>
+    
+    
+    @Query("SELECT hymnVerse FROM hymns")
+    suspend fun getAllHymnsVerses(): List<String>
+    
     //Se utiliza Flow para que cada vez que se añada o borre informacion se actualize atumoaticamente
     @Query("SELECT * FROM hymns")
     fun getAll(): Flow<List<Hymn>>

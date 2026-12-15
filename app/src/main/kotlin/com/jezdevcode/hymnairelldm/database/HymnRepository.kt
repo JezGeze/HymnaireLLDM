@@ -36,6 +36,27 @@ class HymnRepository(private val context: Context ,private val hymnDao: HymnDao)
         return hymnDao.getAllHymnNumber()
     }
     
+    suspend fun getAllHymnSpanishTitle(): List<String>{
+        return hymnDao.getAllHymnSpanishTitle()
+    }
+    
+    suspend fun getAllHymnsTematics(): List<String>{
+        return hymnDao.getAllHymnsTematics()
+    }
+    
+    suspend fun getAllHymnsFirstVerse(): List<String>{
+        return hymnDao.getAllHymnsFirstVerse()
+    }
+    
+    suspend fun getAllHymnsChorus(): List<String>{
+        return hymnDao.getAllHymnsChorus()
+    }
+    
+    suspend fun getAllHymnsVerses(): List<String>{
+        return hymnDao.getAllHymnsVerses()
+    }
+    
+    
     //también podría quedar asi
     // fun getAllHymns() = hymnDao.getAll()
      fun getAllHymns(): Flow<List<Hymn>>{

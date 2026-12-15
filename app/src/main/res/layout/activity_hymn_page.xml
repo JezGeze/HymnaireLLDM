@@ -18,7 +18,46 @@
              android:layout_width="match_parent"
              android:textAlignment="center"
              android:textSize="20sp"
+             android:textColor="@color/primary"
              android:id="@+id/tv_title" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:textAlignment="center"
+             android:textSize="20sp"
+             android:textColor="@color/primary"
+             android:id="@+id/tv_spanish_title" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:textAlignment="center"
+             android:textSize="20sp"
+             android:id="@+id/tv_hymn_tematic" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:textAlignment="center"
+             android:textSize="20sp"
+             android:textColor="@color/primary"
+             android:id="@+id/tv_hymn_first_verse" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:textAlignment="center"
+             android:textSize="20sp"
+             android:id="@+id/tv_hymn_chorus" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:textAlignment="center"
+             android:textSize="20sp"
+             android:id="@+id/tv_hymn_verses" />
+
 
     </LinearLayout>
 

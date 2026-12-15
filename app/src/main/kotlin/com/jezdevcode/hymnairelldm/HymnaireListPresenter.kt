@@ -19,8 +19,13 @@ class HymnaireListPresenter (private val viewHL: HymnaireListContract.HLView, pr
         CoroutineScope(Dispatchers.IO).launch {
             val frenchTitles = modelHL.getAndSendAllHymnsFrenchsTitles()
             val hymnsNumbers = modelHL.getAndSendAllHymnsNumbers()
+            val spanishTitle = modelHL.getAndSendAllSpanishTitle()
+            val hymnsTematics = modelHL.getAndSendAllHymnsTematics()
+            val hymnsFirstVerses = modelHL.getAndSendAllHymnsFirstVerse()
+            val hymnsChoruses = modelHL.getAndSendAllHymnsChorus()
+            val hymnsVerses = modelHL.getAndSendAllHymnsVerses()
             withContext(Dispatchers.Main){
-                viewHL.showFrenchTitles(hymnsNumbers,frenchTitles)
+                viewHL.showFrenchTitles(hymnsNumbers,frenchTitles,spanishTitle,hymnsTematics,hymnsFirstVerses,hymnsChoruses,hymnsVerses)
             }
         }
         
