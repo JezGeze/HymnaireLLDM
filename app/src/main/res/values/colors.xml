@@ -11,4 +11,11 @@
     <color name="text_color_principal_menu">#000000</color> <!-- black color -->
     <!-- end layout activity_principal_menu -->
 
+    <!-- start layout activity_principal_menu -->
+    <color name="text_color_hymn_verse">#000000</color> <!-- black color -->
+    <color name="title_color">#2457A6</color> <!-- royal blue (azul real) -->
+    <color name="spanish_title_color">#8295AC</color> <!-- blue gray (azul grisáceo) -->
+    <!-- end layout activity_principal_menu -->
+
+
 </resources>

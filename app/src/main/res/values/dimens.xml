@@ -3,4 +3,10 @@
     <!-- start layout activity_principal_menu -->
     <dimen name="general_margin">12dp</dimen>
     <!-- end layout activity_principal_menu -->
+    
+    <!-- start layout activity_hymn_page -->
+    <dimen name="title_text_hymn_size">17sp</dimen>
+    <dimen name="general_text_hymn_size">12sp</dimen>
+    <dimen name="general_margin_hymn_text">12dp</dimen>
+    <!-- end layout activity_hymn_page -->
 </resources>

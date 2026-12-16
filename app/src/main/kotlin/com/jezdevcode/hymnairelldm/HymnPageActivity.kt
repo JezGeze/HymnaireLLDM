@@ -41,11 +41,11 @@ class HymnPageActivity : AppCompatActivity() {
         val verses = HtmlCompat.fromHtml(HymnaireListActivity.hymnVerses, HtmlCompat.FROM_HTML_MODE_LEGACY)
         
         tvTitle.text = "$number. $title"
-        tvSpanishTitle.text = "$spanishTitle"
-        tvHymnTematic.text = "$hymnTematic"
-        tvHymnFirstVerse.text = "$firstVerse"
-        tvHymnChorus.text = "$chorus"
-        tvHymnVerses.text = "$verses"
+        tvSpanishTitle.text = spanishTitle
+        tvHymnTematic.text = hymnTematic
+        tvHymnFirstVerse.text = firstVerse
+        tvHymnChorus.text = chorus
+        tvHymnVerses.text = verses
         
     }
     

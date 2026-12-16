@@ -1,16 +1,16 @@
 [
   {
-  "hymnNumber": 1,
+  "hymnNumber": "1",
   "hymnFrenchTitle": "<b>À Dieu soit la Gloire</b>",
   "hymnSpanishTitle": "",
   "hymnTematic": "Alabanza",
-  "hymnFirstVerse": "\nA Dieu soit la gloir<b>e</b>, par Son grand amour,\nDans mon âm<b>e</b> noir<b>e</b>, s’est levé le jour.\nJésus, à ma plac<b>e</b>, mourut sur la croix,\nIl m’offr<b>e</b> sa grâc<b>e</b> et je la reçois!",
-  "hymnChorus": "<b>REFRAIN</b>\n//Gloire à Dieu!// Terre écout<b>e</b> Sa voix!\n//Gloire à Dieu!// Mond<b>e</b> r(é)jouis-toi!\nÔ! Venez au Pèr<b>e</b>, Jésus est vainqueur\nQue tout<b>e</b> la terr<b>e</b> chant<u>e en</u> son honneur!",
-  "hymnVerse": "<b>2</b>\nParfait<b>e</b> rédemption, Chris<u>t a</u> racheté\nPour Dieu par son sang les gens de toute tribu;\nCelui qui de sa bouche confess<b>e</b> Jésus,\nEt qui croit dans son cœur, sera pardonné.\n\n<b>3</b>\nDe Jésus la jo<b>ie</b> remplit notre cœur\nQu’import<b>e</b> qu’on v<b>oi</b>t tout notr<b>e</b> bonheur,\nSelon sa promess<b>e</b> Jésus changera\nDe<u>u-il en</u> allégress<b>e</b>, quand Il reviendra",
+  "hymnFirstVerse": "<br>A Dieu soit la gloir<span style=\"color:red\"><b>e</b></span>, par Son grand amour,<br>Dans mon âm<b>e</b> noir<b>e</b>, s’est levé le jour.<br>Jésus, à ma plac<b>e</b>, mourut sur la croix,<br>Il m’offr<b>e</b> sa grâc<b>e</b> et je la reçois!",
+  "hymnChorus": "<b>REFRAIN</b><br>//Gloire à Dieu!// Terre écout<b>e</b> Sa voix!<br>//Gloire à Dieu!// Mond<b>e</b> r(é)jouis-toi!<br>Ô! Venez au Pèr<b>e</b>, Jésus est vainqueur<br>Que tout<b>e</b> la terr<b>e</b> chant<u>e en</u> son honneur!",
+  "hymnVerse": "<b>2</b><br>Parfait<b>e</b> rédemption, Chris<u>t a</u> racheté<br>Pour Dieu par son sang les gens de toute tribu;<br>Celui qui de sa bouche confess<b>e</b> Jésus,<br>Et qui croit dans son cœur, sera pardonné.<br><br><b>3</b><br><br>De Jésus la jo<b>ie</b> remplit notre cœur<br>Qu’import<b>e</b> qu’on v<b>oi</b>t tout notr<b>e</b> bonheur,<br>Selon sa promess<b>e</b> Jésus changera<br>De<u>u-il en</u> allégress<b>e</b>, quand Il reviendra",
   "favoriteHymn": false
   },
   {
-  "hymnNumber": 2,
+  "hymnNumber": "2",
   "hymnFrenchTitle": "<b>À la bataille</b>",
   "hymnSpanishTitle": "<b>14: A la Batalla</b>",
   "hymnTematic": "Foi et victoire",
@@ -20,7 +20,7 @@
   "favoriteHymn": false
   },
   {
-  "hymnNumber": 3,
+  "hymnNumber": "3",
   "hymnFrenchTitle": "<b>À toi je dirige</b>",
   "hymnSpanishTitle": "<b>46: A ti dirijo mi voz</b>",
   "hymnTematic": "",
